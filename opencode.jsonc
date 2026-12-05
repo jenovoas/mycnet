@@ -4,7 +4,7 @@
     "graphify": {
       "type": "local",
       "command": [
-        "graphify-mcp"
+        "/home/jnovoas/.local/bin/graphify-mcp"
       ]
     }
   }
