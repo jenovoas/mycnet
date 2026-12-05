@@ -1,297 +1,306 @@
 {
   ".claude/settings.json": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.96426,
+    "mtime": 1796441470.1466436,
+    "seen": 1796446976.9420416,
     "ast_hash": "67c24fc8f0d5655e4e36c8a3533e1d58",
-    "semantic_hash": ""
+    "semantic_hash": "67c24fc8f0d5655e4e36c8a3533e1d58",
+    "ast_empty": true
   },
   ".codebuddy/settings.json": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642704,
+    "mtime": 1796441470.1466436,
+    "seen": 1796446976.942047,
     "ast_hash": "ad91fa4f99093884d202fcc5dceb58ad",
-    "semantic_hash": ""
+    "semantic_hash": "ad91fa4f99093884d202fcc5dceb58ad",
+    "ast_empty": true
   },
   ".gemini/hooks/crg-session-start.sh": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642754,
+    "mtime": 1796441470.1506436,
+    "seen": 1796446976.9420505,
     "ast_hash": "680296745559b7dc6159d9af878b0fdf",
-    "semantic_hash": ""
+    "semantic_hash": "680296745559b7dc6159d9af878b0fdf"
   },
   ".gemini/hooks/crg-update.sh": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642785,
+    "mtime": 1796441470.1506436,
+    "seen": 1796446976.942115,
     "ast_hash": "491a00c1f212a87032f83e16f1b0f950",
-    "semantic_hash": ""
+    "semantic_hash": "491a00c1f212a87032f83e16f1b0f950"
   },
   ".gemini/settings.json": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642806,
+    "mtime": 1796441470.1506436,
+    "seen": 1796446976.94216,
     "ast_hash": "7589dc5da07037f4af88fd4b70b69c87",
-    "semantic_hash": ""
+    "semantic_hash": "7589dc5da07037f4af88fd4b70b69c87",
+    "ast_empty": true
   },
   ".qoder/mcp.json": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642825,
+    "mtime": 1796441470.1546435,
+    "seen": 1796446976.9421616,
     "ast_hash": "24ecc62b491a5ca71efff5111f8c1800",
-    "semantic_hash": ""
+    "semantic_hash": "24ecc62b491a5ca71efff5111f8c1800"
   },
   ".qoder/settings.json": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642842,
+    "mtime": 1796441470.1546435,
+    "seen": 1796446976.942198,
     "ast_hash": "7062f9f2dd6f163d52158fe5f8b4f82b",
-    "semantic_hash": ""
+    "semantic_hash": "7062f9f2dd6f163d52158fe5f8b4f82b",
+    "ast_empty": true
   },
   "Cargo.toml": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642866,
+    "mtime": 1796441470.1546435,
+    "seen": 1796446976.9421995,
     "ast_hash": "15337766909885dd420d6eb41cd9ba3e",
-    "semantic_hash": ""
+    "semantic_hash": "15337766909885dd420d6eb41cd9ba3e",
+    "ast_empty": true
   },
   "config/prometheus.yml": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.9642885,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.942201,
     "ast_hash": "1eb6d8a5d2319f93d2e2cd43f52a88e3",
-    "semantic_hash": ""
+    "semantic_hash": "1eb6d8a5d2319f93d2e2cd43f52a88e3"
   },
   "crates/mycnet-connect/Cargo.toml": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9642906,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9422357,
     "ast_hash": "18158822caac68ecb7fffa047d0bc872",
-    "semantic_hash": ""
+    "semantic_hash": "18158822caac68ecb7fffa047d0bc872"
   },
   "crates/mycnet-connect/src/client.rs": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.964295,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9423065,
     "ast_hash": "50128888c76857246dedde595a4a69f4",
-    "semantic_hash": ""
+    "semantic_hash": "50128888c76857246dedde595a4a69f4"
   },
   "crates/mycnet-connect/src/lib.rs": {
-    "mtime": 1793218974.9330876,
-    "seen": 1794463284.964297,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9423451,
     "ast_hash": "f9f03f96188b444c2e43ce45c6fd2a20",
-    "semantic_hash": ""
+    "semantic_hash": "f9f03f96188b444c2e43ce45c6fd2a20"
   },
   "crates/mycnet-connect/src/types.rs": {
-    "mtime": 1793218974.9370875,
-    "seen": 1794463284.9642987,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9423833,
     "ast_hash": "28bd192dff17650771567c33133577a0",
-    "semantic_hash": ""
+    "semantic_hash": "28bd192dff17650771567c33133577a0"
   },
   "crates/mycnet-core/Cargo.toml": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9643006,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9424207,
     "ast_hash": "b099e54d6833b11895916a75fd9f550d",
-    "semantic_hash": ""
+    "semantic_hash": "b099e54d6833b11895916a75fd9f550d"
   },
   "crates/mycnet-core/src/adm.rs": {
-    "mtime": 1793218974.9370875,
-    "seen": 1794463284.9643042,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9424899,
     "ast_hash": "8acf0ca393a2496b07068d504c7a9bed",
-    "semantic_hash": ""
+    "semantic_hash": "8acf0ca393a2496b07068d504c7a9bed"
   },
   "crates/mycnet-core/src/lib.rs": {
-    "mtime": 1793640749.643455,
-    "seen": 1794463284.964306,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9425278,
     "ast_hash": "a8e61bc52349310d0f7f43e8f8b0b7c6",
-    "semantic_hash": ""
+    "semantic_hash": "a8e61bc52349310d0f7f43e8f8b0b7c6"
   },
   "crates/mycnet-core/src/mesh.rs": {
-    "mtime": 1793666710.2442708,
-    "seen": 1794463284.964308,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9425647,
     "ast_hash": "ecef6d49caeaacaabad40509b57fbeb3",
-    "semantic_hash": ""
+    "semantic_hash": "ecef6d49caeaacaabad40509b57fbeb3"
   },
   "crates/mycnet-core/src/predict.rs": {
-    "mtime": 1793640749.643455,
-    "seen": 1794463284.9643097,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9426017,
     "ast_hash": "9f8211d3902907420ce94ef3017474e4",
-    "semantic_hash": ""
+    "semantic_hash": "9f8211d3902907420ce94ef3017474e4"
   },
   "crates/mycnet-core/src/s60.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.9643116,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.942639,
     "ast_hash": "3e6932d661cdc77d2bf7b92caa2a7471",
-    "semantic_hash": ""
+    "semantic_hash": "3e6932d661cdc77d2bf7b92caa2a7471"
   },
   "crates/mycnet-core/src/yhwh.rs": {
-    "mtime": 1793301840.6177955,
-    "seen": 1794463284.964313,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9426765,
     "ast_hash": "1cb3ab5864d7cc50eda6c6cbeaf6e902",
-    "semantic_hash": ""
+    "semantic_hash": "1cb3ab5864d7cc50eda6c6cbeaf6e902"
   },
   "crates/mycnet-daemon/Cargo.toml": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9643145,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.942713,
     "ast_hash": "ebad4f7302c54b1f082d1ab3886e4e99",
-    "semantic_hash": ""
+    "semantic_hash": "ebad4f7302c54b1f082d1ab3886e4e99"
   },
   "crates/mycnet-daemon/src/api.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.9643173,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.942782,
     "ast_hash": "1cb1cf107d3a41ec09ecbf7cc8450da4",
-    "semantic_hash": ""
+    "semantic_hash": "1cb1cf107d3a41ec09ecbf7cc8450da4"
   },
   "crates/mycnet-daemon/src/bin/guardian_uplink.rs": {
-    "mtime": 1794439040.9923773,
-    "seen": 1794463284.9643195,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9428194,
     "ast_hash": "9bd62d22ab38d7a4d223626027d655de",
-    "semantic_hash": ""
+    "semantic_hash": "9bd62d22ab38d7a4d223626027d655de"
   },
   "crates/mycnet-daemon/src/main.rs": {
-    "mtime": 1794439040.9923773,
-    "seen": 1794463284.9643211,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9428618,
     "ast_hash": "63bb46f87fbd7d3a6f88f779a81fc49b",
-    "semantic_hash": ""
+    "semantic_hash": "63bb46f87fbd7d3a6f88f779a81fc49b"
   },
   "crates/mycnet-daemon/src/mesh_udp.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.9643226,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9428995,
     "ast_hash": "d7580c05c7ed249228655490d0dd9819",
-    "semantic_hash": ""
+    "semantic_hash": "d7580c05c7ed249228655490d0dd9819"
   },
   "crates/mycnet-daemon/src/state.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.964324,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9429376,
     "ast_hash": "981535733b9330a1a5e9273990c33f65",
-    "semantic_hash": ""
+    "semantic_hash": "981535733b9330a1a5e9273990c33f65"
   },
   "crates/mycnet-memory/Cargo.toml": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9643257,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9429755,
     "ast_hash": "1190c6c91c612eb93a349d8154f8d263",
-    "semantic_hash": ""
+    "semantic_hash": "1190c6c91c612eb93a349d8154f8d263"
   },
   "crates/mycnet-memory/src/holographic_sync.rs": {
-    "mtime": 1794439404.7242463,
-    "seen": 1794463284.9643292,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9430442,
     "ast_hash": "1446606699e5441c1d690835920be80b",
-    "semantic_hash": ""
+    "semantic_hash": "1446606699e5441c1d690835920be80b"
   },
   "crates/mycnet-memory/src/lattice.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.9643316,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.943083,
     "ast_hash": "29a4e39f39a909b6bc540531da87a013",
-    "semantic_hash": ""
+    "semantic_hash": "29a4e39f39a909b6bc540531da87a013"
   },
   "crates/mycnet-memory/src/lib.rs": {
-    "mtime": 1794439404.7242463,
-    "seen": 1794463284.9643335,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.9431205,
     "ast_hash": "939c1971b76f3281f5bfbc2c29b54c51",
-    "semantic_hash": ""
+    "semantic_hash": "939c1971b76f3281f5bfbc2c29b54c51"
   },
   "crates/mycnet-memory/src/phase_gate.rs": {
-    "mtime": 1793218974.9370875,
-    "seen": 1794463284.9643352,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.9431574,
     "ast_hash": "536e74325933303ef5137163f8e9291d",
-    "semantic_hash": ""
+    "semantic_hash": "536e74325933303ef5137163f8e9291d"
   },
   "crates/mycnet-memory/src/sentinel_bridge.rs": {
-    "mtime": 1794439385.2844672,
-    "seen": 1794463284.9643369,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.943195,
     "ast_hash": "8e3929f5887ba1992af047da1e31914e",
-    "semantic_hash": ""
+    "semantic_hash": "8e3929f5887ba1992af047da1e31914e"
   },
   "crates/mycnet-memory/src/storage.rs": {
-    "mtime": 1794441167.5281427,
-    "seen": 1794463284.964338,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.9432323,
     "ast_hash": "84d0ae2f7851673d8cf7a01f593e0758",
-    "semantic_hash": ""
+    "semantic_hash": "84d0ae2f7851673d8cf7a01f593e0758"
   },
   "crates/mycnet-memory/src/sync.rs": {
-    "mtime": 1793218974.9370875,
-    "seen": 1794463284.9643397,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.9432697,
     "ast_hash": "93d9a9e8c209734dd717d97d0dd78ecd",
-    "semantic_hash": ""
+    "semantic_hash": "93d9a9e8c209734dd717d97d0dd78ecd"
   },
   "docker-compose.yml": {
-    "mtime": 1793218974.9370875,
-    "seen": 1794463284.9643412,
+    "mtime": 1796441470.1666434,
+    "seen": 1796446976.9433072,
     "ast_hash": "3035894aa3fef51798e552733c93b292",
-    "semantic_hash": ""
+    "semantic_hash": "3035894aa3fef51798e552733c93b292"
   },
   "openspec/changes/archive/2026-08-24-broadcast-malla-semillas-fractales/.openspec.yaml": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643426,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9433362,
     "ast_hash": "8dfaa8cd20c69c4d7e4c6084bf72e5ff",
-    "semantic_hash": ""
+    "semantic_hash": "8dfaa8cd20c69c4d7e4c6084bf72e5ff",
+    "ast_empty": true
   },
   "openspec/changes/archive/2026-08-24-comprecion-fractal-lattice/.openspec.yaml": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643443,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.943338,
     "ast_hash": "8dfaa8cd20c69c4d7e4c6084bf72e5ff",
-    "semantic_hash": ""
+    "semantic_hash": "8dfaa8cd20c69c4d7e4c6084bf72e5ff",
+    "ast_empty": true
   },
   "openspec/changes/remediate-rust-advisories-clippy-warnings/.openspec.yaml": {
-    "mtime": 1793719039.5633764,
-    "seen": 1794463284.9643457,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9433398,
     "ast_hash": "e48540a85cd94002ce6e790aeac5a745",
-    "semantic_hash": ""
+    "semantic_hash": "e48540a85cd94002ce6e790aeac5a745",
+    "ast_empty": true
   },
   "openspec/config.yaml": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643471,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.943341,
     "ast_hash": "ce5bc0e150d2d7fa7fed9452ef32cb29",
-    "semantic_hash": ""
+    "semantic_hash": "ce5bc0e150d2d7fa7fed9452ef32cb29",
+    "ast_empty": true
   },
   "scripts/benchmark_comparativo_transportes.py": {
-    "mtime": 1793266271.9743052,
-    "seen": 1794463284.9643486,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.943343,
     "ast_hash": "21d891e45e60e8a720c11e9e97d76ffc",
-    "semantic_hash": ""
+    "semantic_hash": "21d891e45e60e8a720c11e9e97d76ffc"
   },
   "scripts/benchmark_mycnet_transfer.py": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643502,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9433756,
     "ast_hash": "aa12fb77f72559ed3c00e8b693da2c6f",
-    "semantic_hash": ""
+    "semantic_hash": "aa12fb77f72559ed3c00e8b693da2c6f"
   },
   "scripts/benchmark_network_matrix.py": {
-    "mtime": 1793265224.4449449,
-    "seen": 1794463284.9643514,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9434073,
     "ast_hash": "a15bbc7f670dfbf9b27b22f2f080bc5a",
-    "semantic_hash": ""
+    "semantic_hash": "a15bbc7f670dfbf9b27b22f2f080bc5a"
   },
   "scripts/ceph_yhwh_tuner.sh": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.964353,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.94344,
     "ast_hash": "dbe9b81dbb0901e385768d876f6aa491",
-    "semantic_hash": ""
+    "semantic_hash": "dbe9b81dbb0901e385768d876f6aa491"
   },
   "scripts/install-interceptor.sh": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643543,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9434721,
     "ast_hash": "4c3dd34560a656f9fe7ffd25e96940be",
-    "semantic_hash": ""
+    "semantic_hash": "4c3dd34560a656f9fe7ffd25e96940be"
   },
   "scripts/mesh_setup.sh": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643555,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9435036,
     "ast_hash": "14ca3d02e9523617c4f0b991637613cd",
-    "semantic_hash": ""
+    "semantic_hash": "14ca3d02e9523617c4f0b991637613cd"
   },
   "scripts/minio_deploy.sh": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643571,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.943535,
     "ast_hash": "2dfab1f7ebba1cb93f2f1774705cd728",
-    "semantic_hash": ""
+    "semantic_hash": "2dfab1f7ebba1cb93f2f1774705cd728"
   },
   "scripts/mycnet-batctl-snapshot.sh": {
-    "mtime": 1793666700.5763764,
-    "seen": 1794463284.9643583,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9435666,
     "ast_hash": "8cbabdfd30d71c3e6e910433cf596f37",
-    "semantic_hash": ""
+    "semantic_hash": "8cbabdfd30d71c3e6e910433cf596f37"
   },
   "scripts/mycnet-batman.sh": {
-    "mtime": 1793258897.3686683,
-    "seen": 1794463284.9643598,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9435978,
     "ast_hash": "76e3bf24b65ecfc862acb813b2a0bf2a",
-    "semantic_hash": ""
+    "semantic_hash": "76e3bf24b65ecfc862acb813b2a0bf2a"
   },
   "scripts/mycnet_s60_monitor.py": {
-    "mtime": 1793218974.9450874,
-    "seen": 1794463284.9643612,
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.9436295,
     "ast_hash": "a7103b72da5f8dc6bfc91640891937ce",
-    "semantic_hash": ""
+    "semantic_hash": "a7103b72da5f8dc6bfc91640891937ce"
   },
   ".agent/skills/openspec-apply-change/SKILL.md": {
     "mtime": 1793218974.9290876,
@@ -1212,34 +1221,34 @@
     "semantic_hash": ""
   },
   "crates/mycnet-connect/build.rs": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9642925,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9422717,
     "ast_hash": "ce59997ace7cb9b4630e8f43db63a108",
-    "semantic_hash": ""
+    "semantic_hash": "ce59997ace7cb9b4630e8f43db63a108"
   },
   "crates/mycnet-core/build.rs": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.9643018,
+    "mtime": 1796441470.1586435,
+    "seen": 1796446976.9424555,
     "ast_hash": "ce59997ace7cb9b4630e8f43db63a108",
-    "semantic_hash": ""
+    "semantic_hash": "ce59997ace7cb9b4630e8f43db63a108"
   },
   "crates/mycnet-daemon/build.rs": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.964316,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.9427476,
     "ast_hash": "ce59997ace7cb9b4630e8f43db63a108",
-    "semantic_hash": ""
+    "semantic_hash": "ce59997ace7cb9b4630e8f43db63a108"
   },
   "crates/mycnet-memory/build.rs": {
-    "mtime": 1794462638.8536692,
-    "seen": 1794463284.964327,
+    "mtime": 1796441470.1626434,
+    "seen": 1796446976.94301,
     "ast_hash": "ce59997ace7cb9b4630e8f43db63a108",
-    "semantic_hash": ""
+    "semantic_hash": "ce59997ace7cb9b4630e8f43db63a108"
   },
   "scripts/yatra_build_guard.rs": {
-    "mtime": 1794463237.63131,
-    "seen": 1794463284.9643624,
-    "ast_hash": "44555ed01f3d4e3c5101af18d21526a2",
-    "semantic_hash": ""
+    "mtime": 1796441470.206643,
+    "seen": 1796446976.943661,
+    "ast_hash": "ef9177eca898a72c42599f79d606ca9c",
+    "semantic_hash": "ef9177eca898a72c42599f79d606ca9c"
   },
   "docs/MYKV_V1.md": {
     "mtime": 1794457150.7103992,
