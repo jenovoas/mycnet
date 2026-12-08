@@ -1,11 +1,14 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
-    "graphify": {
-      "type": "local",
-      "command": [
-        "/home/jnovoas/.local/bin/graphify-mcp"
-      ]
+    "servers": {
+      "graphify": {
+        "type": "local",
+        "protocol": "legacy",
+        "command": [
+          "/home/jnovoas/.local/bin/graphify-mcp"
+        ]
+      }
     }
   }
 }
