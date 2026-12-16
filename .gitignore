@@ -20,10 +20,3 @@ target/
 !ENGINEERING_MANIFESTO.md
 !PROTOCOLO_YATRA.md
 !docker-compose.yml
-# Added by code-review-graph
-.code-review-graph/
-.claude/settings.json.bak.*
-.omo/
-
-# Grafo y caché local generados por graphify
-/graphify-out/
