@@ -32,6 +32,8 @@ async fn main() -> Result<()> {
 
     info!("🍄 MycNet Daemon arrancando...");
 
+    let api_token = resolve_api_token(std::env::var("MYCNET_API_TOKEN").ok().as_deref())?;
+
     let (tx, _rx) = broadcast::channel::<String>(256);
     // Peer único de métricas; no funciona como filtro de acceso de entrada.
     let metrics_peer = match std::env::var("MYCNET_METRICS_PEER") {
@@ -71,12 +73,47 @@ async fn main() -> Result<()> {
     });
 
     // Servidor HTTP + WebSocket
-    let bind = std::env::var("MYCNET_BIND").unwrap_or_else(|_| "0.0.0.0:7474".into());
+    let bind = resolve_api_bind(std::env::var("MYCNET_BIND").ok().as_deref());
 
     info!("API escuchando en http://{}", bind);
-    let router = api::router(state);
+    let router = api::router(state, api_token);
     let listener = tokio::net::TcpListener::bind(&bind).await?;
     axum::serve(listener, router).await?;
 
     Ok(())
+}
+
+fn resolve_api_bind(env_val: Option<&str>) -> String {
+    match env_val {
+        Some(val) if !val.trim().is_empty() => val.trim().to_owned(),
+        _ => "127.0.0.1:7474".to_owned(),
+    }
+}
+
+fn resolve_api_token(env_val: Option<&str>) -> Result<String> {
+    match env_val {
+        Some(val) if !val.trim().is_empty() => Ok(val.trim().to_owned()),
+        _ => anyhow::bail!("MYCNET_API_TOKEN es obligatorio y no puede estar vacío"),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn default_api_bind_is_loopback() {
+        assert_eq!(resolve_api_bind(None), "127.0.0.1:7474");
+        assert_eq!(resolve_api_bind(Some("")), "127.0.0.1:7474");
+        assert_eq!(resolve_api_bind(Some("   ")), "127.0.0.1:7474");
+        assert_eq!(resolve_api_bind(Some("10.88.0.6:7474")), "10.88.0.6:7474");
+    }
+
+    #[test]
+    fn api_token_is_required_and_non_empty() {
+        assert!(resolve_api_token(None).is_err());
+        assert!(resolve_api_token(Some("")).is_err());
+        assert!(resolve_api_token(Some("   ")).is_err());
+        assert_eq!(resolve_api_token(Some("secret-token")).unwrap(), "secret-token");
+    }
 }
