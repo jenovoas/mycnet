@@ -147,3 +147,30 @@ fn parse_event(v: &serde_json::Value) -> MeshEvent {
         _ => MeshEvent::Unknown(v.clone()),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::parse_event;
+    use crate::MeshEvent;
+    use serde_json::json;
+
+    #[test]
+    fn parses_mesh_tick_and_defaults_malformed_fields() {
+        let event = parse_event(&json!({"type":"mesh_tick","tick":"bad","phase":"P2","neighbors":-1}));
+        assert!(matches!(event, MeshEvent::Tick { tick: 0, phase, neighbors: 0, .. } if phase == "P2"));
+    }
+
+    #[test]
+    fn parses_phase_change_and_preserves_unknown_events() {
+        let phase = parse_event(&json!({"type":"phase_change","old_phase":"a","new_phase":"b","factor":300}));
+        assert!(matches!(phase, MeshEvent::PhaseChange { factor: 0, .. }));
+        let unknown = json!({"type":"future","payload":[1,2]});
+        assert!(matches!(parse_event(&unknown), MeshEvent::Unknown(value) if value == unknown));
+    }
+
+    #[test]
+    fn parses_low_coherence() {
+        assert!(matches!(parse_event(&json!({"type":"low_coherence","coherence":"c","threshold":"t"})),
+            MeshEvent::LowCoherence { coherence, threshold } if coherence == "c" && threshold == "t"));
+    }
+}
