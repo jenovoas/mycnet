@@ -83,7 +83,13 @@ impl MycNetClient {
                         }
                     };
 
-                    let event = parse_event(&v);
+                    let event = match parse_event(&v) {
+                        Ok(event) => event,
+                        Err(e) => {
+                            warn!("Evento inválido: {}", e);
+                            continue;
+                        }
+                    };
 
                     // Detectar nodos nuevos/caídos
                     if let Some(nodes) = v["nodes"].as_array() {
@@ -127,24 +133,24 @@ impl MycNetClient {
     }
 }
 
-fn parse_event(v: &serde_json::Value) -> MeshEvent {
+fn parse_event(v: &serde_json::Value) -> Result<MeshEvent> {
     match v["type"].as_str() {
-        Some("mesh_tick") => MeshEvent::Tick {
+        Some("mesh_tick") => Ok(MeshEvent::Tick {
             tick: v["tick"].as_u64().unwrap_or(0),
             phase: v["phase"].as_str().unwrap_or("").to_string(),
             coherence: v["coherence"].as_str().unwrap_or("").to_string(),
             neighbors: v["neighbors"].as_u64().unwrap_or(0) as usize,
-        },
-        Some("phase_change") => MeshEvent::PhaseChange {
+        }),
+        Some("phase_change") => Ok(MeshEvent::PhaseChange {
             old_phase: v["old_phase"].as_str().unwrap_or("").to_string(),
             new_phase: v["new_phase"].as_str().unwrap_or("").to_string(),
-            factor: v["factor"].as_u64().unwrap_or(0) as u8,
-        },
-        Some("low_coherence") => MeshEvent::LowCoherence {
+            factor: v["factor"].as_u64().and_then(|n| u8::try_from(n).ok()).ok_or_else(|| anyhow::anyhow!("factor fuera de rango u8"))?,
+        }),
+        Some("low_coherence") => Ok(MeshEvent::LowCoherence {
             coherence: v["coherence"].as_str().unwrap_or("").to_string(),
             threshold: v["threshold"].as_str().unwrap_or("").to_string(),
-        },
-        _ => MeshEvent::Unknown(v.clone()),
+        }),
+        _ => Ok(MeshEvent::Unknown(v.clone())),
     }
 }
 
@@ -156,21 +162,23 @@ mod tests {
 
     #[test]
     fn parses_mesh_tick_and_defaults_malformed_fields() {
-        let event = parse_event(&json!({"type":"mesh_tick","tick":"bad","phase":"P2","neighbors":-1}));
+        let event = parse_event(&json!({"type":"mesh_tick","tick":"bad","phase":"P2","neighbors":-1})).unwrap();
         assert!(matches!(event, MeshEvent::Tick { tick: 0, phase, neighbors: 0, .. } if phase == "P2"));
     }
 
     #[test]
     fn parses_phase_change_and_preserves_unknown_events() {
-        let phase = parse_event(&json!({"type":"phase_change","old_phase":"a","new_phase":"b","factor":300}));
-        assert!(matches!(phase, MeshEvent::PhaseChange { factor: 0, .. }));
+        let at_max = parse_event(&json!({"type":"phase_change","factor":255})).unwrap();
+        assert!(matches!(at_max, MeshEvent::PhaseChange { factor: 255, .. }));
+        assert!(parse_event(&json!({"type":"phase_change","factor":256})).is_err());
+        assert!(parse_event(&json!({"type":"phase_change","factor":300})).is_err());
         let unknown = json!({"type":"future","payload":[1,2]});
-        assert!(matches!(parse_event(&unknown), MeshEvent::Unknown(value) if value == unknown));
+        assert!(matches!(parse_event(&unknown).unwrap(), MeshEvent::Unknown(value) if value == unknown));
     }
 
     #[test]
     fn parses_low_coherence() {
-        assert!(matches!(parse_event(&json!({"type":"low_coherence","coherence":"c","threshold":"t"})),
+        assert!(matches!(parse_event(&json!({"type":"low_coherence","coherence":"c","threshold":"t"})).unwrap(),
             MeshEvent::LowCoherence { coherence, threshold } if coherence == "c" && threshold == "t"));
     }
 }
